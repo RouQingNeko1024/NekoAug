@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"airplus:modern/ladder"},"facing=east":{"model":"airplus:modern/ladder","y":90},"facing=south":{"model":"airplus:modern/ladder","y":180},"facing=west":{"model":"airplus:modern/ladder","y":270}}}

@@ -1,0 +1,31 @@
+{
+  "SelectedShader": "bluefog",
+  "ClickGui": {
+    "X": 797,
+    "Y": 456,
+    "Width": 1154,
+    "Height": 680,
+    "WindowWidth": 1280,
+    "WindowHeight": 688,
+    "WindowX": 797,
+    "WindowY": 456,
+    "Visible": true,
+    "FullScreen": false,
+    "SelectedModule": "Velocity",
+    "SelectedCategory": "COMBAT"
+  },
+  "Configs": {
+    "X": 844,
+    "Y": 498,
+    "Width": 872,
+    "Height": 380,
+    "WindowWidth": 1280,
+    "WindowHeight": 688,
+    "WindowX": 844,
+    "WindowY": 498,
+    "Visible": false,
+    "FullScreen": false
+  },
+  "API-Key": "",
+  "RemoveInvalidAccounts": false
+}

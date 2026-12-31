@@ -1,0 +1,1 @@
+{"variants":{"facing=down":{"model":"airplus:modern/dispenser_vertical","x":180},"facing=up":{"model":"airplus:modern/dispenser_vertical"},"facing=north":{"model":"airplus:modern/dispenser"},"facing=south":{"model":"airplus:modern/dispenser","y":180},"facing=west":{"model":"airplus:modern/dispenser","y":270},"facing=east":{"model":"airplus:modern/dispenser","y":90}}}

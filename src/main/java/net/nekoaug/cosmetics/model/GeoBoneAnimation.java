@@ -1,0 +1,8 @@
+package net.nekoaug.cosmetics.model;
+
+public class GeoBoneAnimation {
+   public GeoVectorKeyFrameList scaleKeyFrames;
+   public GeoVectorKeyFrameList positionKeyFrames;
+   public String boneName;
+   public GeoVectorKeyFrameList rotationKeyFrames;
+}

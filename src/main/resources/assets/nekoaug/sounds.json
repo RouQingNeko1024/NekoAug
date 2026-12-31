@@ -1,0 +1,14 @@
+{
+  "knife_slash1": {
+    "category": "player",
+    "sounds": [
+      "nekoaug:cs2/knife_slash1"
+    ]
+  },
+  "knife_slash2": {
+    "category": "player",
+    "sounds": [
+      "nekoaug:cs2/knife_slash2"
+    ]
+  }
+}

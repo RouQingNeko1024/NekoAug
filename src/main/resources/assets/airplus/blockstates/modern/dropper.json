@@ -1,0 +1,1 @@
+{"variants":{"facing=down":{"model":"airplus:modern/dropper_vertical","x":180},"facing=up":{"model":"airplus:modern/dropper_vertical"},"facing=north":{"model":"airplus:modern/dropper"},"facing=south":{"model":"airplus:modern/dropper","y":180},"facing=west":{"model":"airplus:modern/dropper","y":270},"facing=east":{"model":"airplus:modern/dropper","y":90}}}

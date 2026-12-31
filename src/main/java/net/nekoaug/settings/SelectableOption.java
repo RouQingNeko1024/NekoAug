@@ -1,0 +1,13 @@
+package net.nekoaug.settings;
+
+public interface SelectableOption {
+   boolean isSelected();
+
+   default boolean isVisible() {
+      return true;
+   }
+
+   void setSelected(boolean flag);
+
+   String getName();
+}

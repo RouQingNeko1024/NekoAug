@@ -1,0 +1,34 @@
+package net.nekoaug.settings.options;
+
+
+import net.nekoaug.settings.SelectableOption;
+public enum NotificationCategoryOption implements SelectableOption {
+   MODULE_TOGGLES("ModuleToggles", false),
+   LEVEL_SYSTEM("LevelSystem", true),
+   CONFIG_SYSTEM("ConfigSystem", true),
+   BEVERAGE_NOTIFICATION("BeverageNotification", true),
+   ENDER_PEARL_NOTIFICATION("EnderPearlNotification", true),
+   VANISH_NOTIFICATION("VanishNotification", true);
+
+private final String name;
+   private boolean selected;
+private NotificationCategoryOption(String str, boolean flag) {
+      this.name = str;
+      this.selected = flag;
+   }
+
+   @Override
+   public String getName() {
+      return this.name;
+   }
+
+   @Override
+   public boolean isSelected() {
+      return this.selected;
+   }
+
+   @Override
+   public void setSelected(boolean flag) {
+      this.selected = flag;
+   }
+}

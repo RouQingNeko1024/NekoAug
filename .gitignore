@@ -1,0 +1,17 @@
+/target/
+/run/
+/ViaVersion/
+/augustus/
+*.log
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+tools/
+worklist/
+logs/
+_check/
+_smoke/
